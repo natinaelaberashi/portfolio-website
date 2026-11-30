@@ -38,7 +38,7 @@ function App(){
   <main id="main">
    <section className="hero" id="home"><div className="wrap hero-grid">
     <div><p className="eyebrow"><span className="pulse" aria-hidden="true"></span> OPEN TO PROFESSIONAL ROLES · GRADUATE PROGRAMMES · INTERNSHIPS</p>
-     <h1>Data &amp; analytics.<br/><em>Customer operations.</em><br/>Business &amp; technology.</h1>
+     <h1>Data &amp; analytics.<br/><em>Customer operations.</em><br/>Business &amp; technology.<br/><span>Banking · Financial services · Payments · Logistics</span></h1>
      <p className="hero-lead">I'm <strong>Natinael Abera Shibeshi</strong> — a customer operations and data-focused professional with 3+ years of experience across financial services and e-commerce support. I combine <strong>Excel reporting, data quality, case management and cross-team coordination</strong> with growing SQL, Python and analytics skills through my MSc in Computer Science – Data Science. I'm open to roles and internships in <strong>data, customer and business operations, banking, payments, technology and logistics-related services</strong>.</p>
      <div className="actions"><a className="primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a className="secondary" href="#contact">Get in touch <span aria-hidden="true">→</span></a></div>
      <div className="hero-meta"><span>Data · Excel · SQL</span><span>Customer &amp; business operations</span><span>Banking · Payments · Logistics</span></div>
