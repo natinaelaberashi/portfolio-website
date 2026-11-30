@@ -3,6 +3,7 @@ import './portfolio.scss';
 
 const github = 'https://github.com/natinaelaberashi';
 const projects = [
+  {title:'Enterprise IT Security & Analytics Lab',category:'Identity & analytics',desc:'Interactive synthetic access-review and service desk analytics lab: 12 demo identities, MFA coverage, privileged-access findings, 36 sample tickets, Python and SQL analysis.',link:'https://natinaelaberashi.github.io/portfolio-website/projects/enterprise-it-security-analytics-lab/',tag:'Live interactive lab'},
   {title:'Transaction Processing & Operations Analytics',category:'Transaction operations',desc:'SQL analysis of synthetic transaction records, including approval and decline patterns, channel comparisons, payment exceptions and operational KPIs.',link:github+'/it-support-ticket-system',tag:'SQL case study'},
   {title:'CloudDesk IT Service Desk Analytics',category:'Analytics application',desc:'Interactive dashboard exploring 600 synthetic tickets, priority, backlog, resolution times, SLA compliance and team workload.',link:github+'/cloud-desk-it-support',tag:'Live dashboard'},
   {title:'Data Analytics & Operations Lab',category:'Data analytics',desc:'Independent SQL exercises, sample data and operations reporting materials.',link:github+'/portfolio-website/tree/main/data-analytics-operations-lab',tag:'Learning project'},
@@ -23,7 +24,7 @@ const areas = [
 function App(){
  const [menu,setMenu]=useState(false);
  const [filter,setFilter]=useState('All');
- const categories=['All','Transaction operations','Analytics application','Data analytics','Reporting & dashboards','Payment operations','Transferable analytics'];
+ const categories=['All','Transaction operations','Analytics application','Data analytics','Reporting & dashboards','Payment operations','Transferable analytics','Identity & analytics'];
  const shown=filter==='All'?projects:projects.filter(p=>p.category===filter);
  return <div className="site">
   <a className="skip" href="#main">Skip to main content</a>
