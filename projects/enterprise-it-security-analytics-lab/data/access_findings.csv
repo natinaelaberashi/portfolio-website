@@ -1,0 +1,4 @@
+role,finding
+"Privileged Admin","Privileged role missing MFA"
+"Auditor","Potential role conflict"
+"Privileged Admin","Vendor privileged role: review"
