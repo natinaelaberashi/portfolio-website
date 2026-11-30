@@ -1,0 +1,29 @@
+name: Enterprise IT Security Analytics Lab Tests
+
+on:
+  push:
+    paths:
+      - 'projects/enterprise-it-security-analytics-lab/**'
+      - '.github/workflows/test-enterprise-lab.yml'
+  pull_request:
+    paths:
+      - 'projects/enterprise-it-security-analytics-lab/**'
+      - '.github/workflows/test-enterprise-lab.yml'
+
+jobs:
+  test-lab:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run pipeline and unit tests
+        working-directory: projects/enterprise-it-security-analytics-lab
+        run: |
+          python src/pipeline.py
+          python -m unittest discover -s tests -v
