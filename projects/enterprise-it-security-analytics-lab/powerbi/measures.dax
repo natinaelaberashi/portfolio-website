@@ -1,0 +1,15 @@
+-- Create each measure separately in the named table in Power BI Desktop.
+-- Identities table:
+Total Identities = COUNTROWS(identities)
+Active Identities = CALCULATE(COUNTROWS(identities), identities[is_active] = 1)
+Active MFA Coverage % = DIVIDE(CALCULATE(COUNTROWS(identities), identities[is_active] = 1, identities[mfa_enabled] = 1), [Active Identities])
+Access Review Findings =
+    CALCULATE(COUNTROWS(identities), identities[is_active] = 1, identities[role] IN {"Privileged Admin", "Security Admin"}, identities[mfa_enabled] = 0)
+    + CALCULATE(COUNTROWS(identities), identities[is_active] = 1, identities[is_vendor] = 1, identities[role] IN {"Privileged Admin", "Security Admin"})
+    + CALCULATE(COUNTROWS(identities), identities[role_conflict] = 1)
+
+-- Tickets table:
+Total Tickets = COUNTROWS(tickets)
+Unresolved Tickets = CALCULATE(COUNTROWS(tickets), tickets[status] <> "Resolved")
+Resolved Tickets = CALCULATE(COUNTROWS(tickets), tickets[status] = "Resolved")
+Resolution Rate % = DIVIDE([Resolved Tickets], [Total Tickets])
