@@ -1,3 +1,4 @@
-# https://www.robotstxt.org/robotstxt.html
+# Project-local robots file; host-root robots.txt governs crawler access.
 User-agent: *
-Disallow:
+Allow: /
+Sitemap: https://natinaelaberashi.github.io/portfolio-website/sitemap.xml
