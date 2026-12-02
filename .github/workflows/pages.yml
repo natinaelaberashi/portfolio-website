@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -41,6 +42,22 @@ jobs:
         with:
           path: ./build
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Confirm Pages artifact is available
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          for attempt in $(seq 1 24); do
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq "[.artifacts[] | select(.name == \"$ARTIFACT_NAME\" and .expired == false)] | length") || count=0
+            if [ "$count" = "1" ]; then
+              echo "Pages artifact available."
+              exit 0
+            fi
+            echo "Artifact not yet available (attempt $attempt/24)."
+            sleep 5
+          done
+          echo "::error::Pages artifact did not become available."
+          exit 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
