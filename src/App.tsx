@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './portfolio.scss';
+import Journey from './Journey';
 
 const github = 'https://github.com/natinaelaberashi';
 const projects = [
@@ -32,7 +33,7 @@ function App(){
     <a className="brand" href="#home" aria-label="Natinael Abera Shibeshi, home"><span className="brand-mark">NA.</span><span>Natinael <b>Shibeshi</b></span></a>
     <button className="menu-toggle" type="button" aria-expanded={menu} aria-controls="site-links" onClick={()=>setMenu(!menu)}>{menu?'Close':'Menu'} <span aria-hidden="true">{menu?'×':'☰'}</span></button>
     <nav id="site-links" aria-label="Main navigation" className={menu?'links open':'links'}>
-     {['About','Expertise','Experience','Projects','Education','Contact'].map(s=><a key={s} href={'#'+s.toLowerCase()} onClick={()=>setMenu(false)}>{s}</a>)}
+     {['About','Expertise','Experience','Projects','Education','Journey','Contact'].map(s=><a key={s} href={'#'+s.toLowerCase()} onClick={()=>setMenu(false)}>{s}</a>)}
     </nav>
    </div></header>
   <main id="main">
@@ -62,7 +63,8 @@ function App(){
    <a className="text-link" href={github} target="_blank" rel="noopener noreferrer">Explore all GitHub repositories <span aria-hidden="true">↗</span></a>
    </div></section>
    <section className="section education" id="education"><div className="wrap"><p className="kicker">05 — EDUCATION</p><div className="section-head"><h2>Always <em>learning.</em></h2></div><div className="edu-grid"><article><span className="edu-label">2026 — PRESENT</span><h3>MSc Computer Science – Data Science</h3><p>WSB University · Poland</p><span>In progress</span><p className="edu-desc">Developing capabilities in programming, data analytics, statistics and applied data science.</p></article><article><span className="edu-label">2021 — 2023</span><h3>MSc Management &amp; Organization</h3><p>Silesian University of Technology · Poland</p><span>Completed</span><p className="edu-desc">Graduate study in management, organisational practice and business operations.</p></article><article><span className="edu-label">Completed 2017</span><h3>BSc Civil Engineering</h3><p>Addis College · Ethiopia</p><span>Completed</span><p className="edu-desc">Engineering principles, applied mathematics and structured problem-solving.</p></article></div><div className="section-head" style={{marginTop:'42px'}}><div><p className="kicker">SELECTED CREDENTIALS</p><h2>Continuing <em>professional development.</em></h2></div></div><div className="edu-grid"><article><span className="edu-label">2026</span><h3>IBM SkillsBuild — Data Fundamentals</h3><p>Data analysis, data science foundations and visualisation</p><a className="text-link" href="https://www.credly.com/badges/6d1cc01c-20bf-4b3b-b0f0-e7290e90f28f/public_url" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></article><article><span className="edu-label">2026</span><h3>Cisco — Python Essentials 1</h3><p>Python programming and algorithmic thinking</p><a className="text-link" href="https://www.credly.com/badges/8900df41-20ad-4a92-9291-b5be08d42bf9/public_url" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></article><article><span className="edu-label">2025</span><h3>beVisioneers Fellowship — Cohort 2</h3><p>Foundation Year: sustainability, innovation and leadership</p><a className="text-link" href="https://eu.credential.net/90708b1d-43d8-421c-8a4f-7e171d931c6a" target="_blank" rel="noopener noreferrer">View certificate ↗</a></article></div></div></section>
-   <section className="contact-section" id="contact"><div className="wrap contact-grid"><div><p className="kicker">06 — LET'S CONNECT</p><h2>Let's turn insight <em>into impact.</em></h2>
+   <Journey/>
+   <section className="contact-section" id="contact"><div className="wrap contact-grid"><div><p className="kicker">07 — LET'S CONNECT</p><h2>Let's turn insight <em>into impact.</em></h2>
    <p style={{fontWeight:700,letterSpacing:'.06em',fontSize:'.85rem',textTransform:'uppercase'}}>Data Analytics · Customer Operations · Business Services · Technology</p>
    <p>I am interested in bringing together <strong>financial services, business operations, data analytics and technology</strong> to solve practical challenges, improve processes and support informed decision-making.</p>
    <p>My professional experience at <strong>Euronet and Concentrix</strong> has given me a foundation in payment-related operations, customer support, transaction investigations, data accuracy and cross-functional collaboration. Building on my master's degree in Management &amp; Organization, I am currently pursuing a second MSc in Computer Science – Data Science, further developing my capabilities in <strong>Microsoft Excel, SQL, Python, Power BI, data analytics and business intelligence</strong>.</p>
