@@ -21,3 +21,21 @@
 .journey-close{position:absolute;right:12px;top:12px;border:1px solid #798b81;border-radius:50%;width:42px;height:42px;font-size:27px;line-height:1;background:#101817e6;color:#fff;z-index:2}
 @media(max-width:1000px){.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.journey-grid{grid-template-columns:1fr;gap:14px}.journey-banner{align-items:flex-start;flex-direction:column}.journey-copy{padding:18px}}
+.journey-mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));height:100%;width:100%;gap:3px;padding:3px;box-sizing:border-box;background:#23322e}
+.journey-mosaic>div{display:flex;align-items:center;justify-content:center;min-height:0;min-width:0;background:#0b1015;overflow:hidden}
+.journey-mosaic img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.journey-mosaic-wedding{grid-template-columns:1.55fr 1fr}
+.journey-mosaic-wedding>div:first-child{grid-row:span 2}
+.journey-mosaic-wedding>div:first-child img{width:100%;height:100%}
+.journey-image:hover .journey-mosaic img{transform:none}
+.journey-photo-count{position:absolute;left:10px;bottom:10px;background:#101817eb;border:1px solid #ffffff50;border-radius:20px;padding:7px 10px;color:#d3f3af;font-size:11px;letter-spacing:.03em}
+.journey-dialog-content>.journey-viewer{padding:0;display:grid;place-items:center;background:#0b1015}
+.journey-viewer>img{display:block;width:auto;height:auto;max-width:100%;max-height:68vh;object-fit:contain;margin:auto}
+.journey-dialog-content>.journey-viewer-collection{width:min(720px,92vw);min-height:300px;padding:18px 0 0;box-sizing:border-box}
+.journey-viewer-collection>img{max-height:50vh;max-width:100%}
+.journey-dialog .journey-viewer-caption{padding:12px 20px;text-align:center;font-size:12px}
+.journey-dialog-content>.journey-thumbnails{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px 16px;border-bottom:1px solid #3b4c52}
+.journey-thumbnails button{padding:3px;border:1px solid #52675c;border-radius:6px;background:#0b1015;width:65px;height:53px;cursor:pointer}
+.journey-thumbnails button[aria-pressed=true]{border:2px solid #d3f3af}
+.journey-thumbnails img{width:100%;height:100%;object-fit:contain;display:block}
+@media(max-width:720px){.journey-dialog-content>.journey-viewer-collection{min-height:230px}}
