@@ -25,7 +25,7 @@ test('filters moments by category and resets to all', () => {
 test('offers photo collections for Paris, the wedding and friendships', () => {
   render(<Journey />);
   expect(screen.getByRole('button', {name:'Open photo collection: Bridging cultures through friendship'})).toBeInTheDocument();
-  expect(screen.getByRole('button', {name:'Open photo collection: Friendship beyond borders'})).toBeInTheDocument();
+  expect(screen.getByRole('button', {name:'Open photo collection: Friendship beyond borders'})).toHaveTextContent('11 photographs');
   fireEvent.click(screen.getByRole('button', {name:'European experiences'}));
   expect(screen.getByRole('button', {name:'Open photo collection: Discovering Paris'})).toBeInTheDocument();
   expect(screen.getByText('4 photographs')).toBeInTheDocument();

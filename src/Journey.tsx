@@ -20,7 +20,12 @@ const moments: Moment[] = [
     {image:'friends-football',alt:'Friends spending time together on the football field'},
     {image:'friends-dinner',alt:'An evening gathering with friends'},
     {image:'friends-outside',alt:'Enjoying time with a friend at a café'},
-    {image:'friends-relaxing',alt:'A relaxed moment catching up with a friend'}
+    {image:'friends-relaxing',alt:'A relaxed moment catching up with a friend'},
+    {image:'friends-presentation',alt:'Natinael speaking at a presentation (digitally enhanced)'},
+    {image:'friends-krakow-portrait',alt:'Natinael near historic architecture in Kraków (digitally enhanced)'},
+    {image:'friends-city-portrait',alt:'Natinael in a city centre (digitally enhanced)'},
+    {image:'friends-evening-portrait',alt:'Natinael enjoying an evening in Poland (digitally enhanced)'},
+    {image:'friends-warsaw-heritage',alt:'Natinael outside a historic church in Warsaw'}
   ]},
   {image:'engineering-milestone',category:'Academic milestones',title:'From engineering to Europe',place:'Ethiopia',caption:'Celebrating my engineering graduation journey at Addis College and the academic foundations that opened the door to postgraduate studies in Poland.'},
   {image:'team-celebration',category:'Global teamwork',title:'Professional connections beyond work',place:'Poland',caption:'Building a welcoming, inclusive team culture through meaningful connections and shared moments outside the workplace.'},
