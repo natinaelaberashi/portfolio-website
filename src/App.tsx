@@ -38,12 +38,12 @@ function App(){
    </div></header>
   <main id="main">
    <section className="hero" id="home"><div className="wrap hero-grid">
-    <div><p className="eyebrow"><span className="pulse" aria-hidden="true"></span> OPEN TO PROFESSIONAL ROLES · GRADUATE PROGRAMMES · INTERNSHIPS</p>
-     <h1>Data Operations<br/><em>&amp; Reporting</em></h1>
-     <p className="hero-industries">Payments · Financial Operations · Application Support</p>
+    <div><p className="eyebrow"><span className="pulse" aria-hidden="true"></span> WARSAW, POLAND</p>
+     <h1>Data, Payments<br/><em>&amp; Application Support</em></h1>
+     <p className="hero-industries">Data Operations · Financial Operations · Reporting</p>
      <div className="hero-introduction">
-      <p className="hero-lead">I investigate payment exceptions, validate transaction data and build operational reports with SQL, Excel and Power BI. At Euronet Polska, I supported cross-border remittances on the Ria Money Transfer project.</p>
-      <p className="hero-lead">Based in Warsaw and pursuing an MSc in Computer Science with a Data Science specialization at WSB University.</p>
+      <p className="hero-lead">At Euronet Polska, I investigated cross-border payment issues on the Ria Money Transfer project. I used SQL and Postman to check transaction and API data, and Excel and Power BI to report recurring exceptions.</p>
+      <p className="hero-lead">I’m pursuing an MSc in Computer Science with a Data Science specialization at WSB University.</p>
      </div>
      <div className="actions"><a className="primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a className="secondary" href="#contact">Get in touch <span aria-hidden="true">→</span></a></div>
      <div className="hero-meta"><span>SQL · Excel · Power BI</span><span>Data quality · KPI reporting</span><span>Cross-border payments</span></div>
